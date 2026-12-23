@@ -31,8 +31,8 @@
   },
   "8": {
     "minimal": 6.0,
-    "evolved": 9.8,
-    "ultimate": 12.1,
+    "evolved": 9.9,
+    "ultimate": 12.2,
     "forbidden": 14.6
   },
   "9": {
@@ -478,5 +478,53 @@
     "evolved": 7.0,
     "ultimate": 10.4,
     "forbidden": 12.7
+  },
+  "90": {
+    "minimal": 1.0,
+    "evolved": 5.0,
+    "ultimate": 8.0,
+    "forbidden": 11.0
+  },
+  "91": {
+    "minimal": 3.0,
+    "evolved": 5.0,
+    "ultimate": 9.0,
+    "forbidden": 12.0
+  },
+  "92": {
+    "minimal": 3.0,
+    "evolved": 6.0,
+    "ultimate": 9.0,
+    "forbidden": 12.0
+  },
+  "93": {
+    "minimal": 4.0,
+    "evolved": 7.0,
+    "ultimate": 9.0,
+    "forbidden": 13.0
+  },
+  "94": {
+    "minimal": 4.0,
+    "evolved": 7.0,
+    "ultimate": 10.0,
+    "forbidden": 13.0
+  },
+  "95": {
+    "minimal": 2.0,
+    "evolved": 5.0,
+    "ultimate": 8.0,
+    "forbidden": 11.0
+  },
+  "96": {
+    "minimal": 2.0,
+    "evolved": 5.0,
+    "ultimate": 8.0,
+    "forbidden": 11.0
+  },
+  "97": {
+    "minimal": 3.0,
+    "evolved": 6.0,
+    "ultimate": 9.0,
+    "forbidden": 12.0
   }
 }

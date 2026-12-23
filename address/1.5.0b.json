@@ -1,0 +1,20 @@
+{
+  "gameScene": {
+    "classRVA": "0x288FAC0",
+    "staticFieldsOffset": "0x98",
+    "instanceReferenceOffset": "0x00"
+  },
+  "resultsScene": {
+    "classRVA": "0x28C44E0"
+  },
+  "resultsSceneManager": {
+    "classRVA": "0x28A1390",
+    "staticFieldsOffset": "0x98",
+    "instanceReferenceOffset": "0x40",
+    "array1Offset": "0x30",
+    "array2Offset": "0x38",
+    "arrayCountOffset": "0x18",
+    "arrayDataOffset": "0x20",
+    "arrayNodeInstanceOffset": "0x18"
+  }
+}
